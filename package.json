@@ -1,6 +1,9 @@
 {
   "name": "@xloid/sdk",
-  "version": "1.0.0",
+  "version": "0.1.0",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Official Xloid SDK for Node.js & TypeScript - Login with Xloid (OAuth 2.0 / OIDC + PKCE) and Xloid Public APIs Client",
   "license": "MIT",
   "type": "module",
